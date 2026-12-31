@@ -1,0 +1,20 @@
+.common-button {
+  padding: 13px 22px;
+  border: none;
+  border-radius: 9px;
+  background: #183153;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.common-button:hover {
+  background: #159b9b;
+  transform: translateY(-2px);
+}
+
+.common-button:active {
+  transform: translateY(0);
+}
